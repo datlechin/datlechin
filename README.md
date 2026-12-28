@@ -5,7 +5,7 @@ I'm a software developer in Ho Chi Minh City. I build open source products full-
 ## Projects
 
 - **[TablePro](https://github.com/TableProApp/TablePro)**: a native database client for macOS, Windows, Linux, iPhone and iPad.
-- **[OSMates](https://github.com/osmates/osmates)**: Windows, Linux and macOS virtual machines on your Mac, which an AI agent can drive. In beta.
+- **[OSMates](https://github.com/osmates/osmates)**: Windows, Linux and macOS virtual machines on your Mac, which an AI agent can drive.
 - **[Pitboard](https://github.com/datlechin/pitboard)**: switches AI coding tools between your accounts, on macOS, Windows and Linux.
 - **[Halogen](https://github.com/halogenhq/halogen)**: admin panels for Laravel Rust, Go and PHP.
 - **[Filament Menu Builder](https://github.com/datlechin/filament-menu-builder)**: nested menus for Filament and Laravel apps.
