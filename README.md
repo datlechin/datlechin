@@ -16,9 +16,9 @@ I also contribute to projects I build on, including [Flarum](https://github.com/
 ## Latest releases
 
 <!-- releases:start -->
-- [Halogen v0.9.0](https://github.com/halogenhq/halogen/releases/tag/v0.9.0), Dec 29, 2026
-- [OSMates v0.10.1-beta.1](https://github.com/osmates/osmates/releases/tag/v0.10.1-beta.1), Dec 28, 2026
-- [TablePro v0.93.0](https://github.com/TableProApp/TablePro/releases/tag/v0.93.0), Dec 28, 2026
+- [Halogen v0.10.0](https://github.com/halogenhq/halogen/releases/tag/v0.10.0), Dec 31, 2026
+- [OSMates v0.10.2-beta.1](https://github.com/osmates/osmates/releases/tag/v0.10.2-beta.1), Dec 31, 2026
+- [TablePro v0.93.1](https://github.com/TableProApp/TablePro/releases/tag/v0.93.1), Dec 30, 2026
 - [Filament Menu Builder v2.0.1](https://github.com/datlechin/filament-menu-builder/releases/tag/v2.0.1), Dec 12, 2026
 - [Pitboard v0.15.3](https://github.com/datlechin/pitboard/releases/tag/v0.15.3), Nov 15, 2026
 <!-- releases:end -->
